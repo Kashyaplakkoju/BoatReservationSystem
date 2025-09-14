@@ -1,0 +1,8 @@
+Rowboat,4
+Catamaran,12
+Canoe,2
+Houseboat,8
+Kayak,1
+Pontoon,15
+Dinghy,3
+Sailboat,6
